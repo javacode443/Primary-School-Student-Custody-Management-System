@@ -1,0 +1,92 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">学号：</view>
+<view class="detail-item-text">{{detailList.xuehao}}</view>
+</view>
+    <!-- ${column.loginUser}, xueshengxingming,随-->
+<view class="detail-item-box" >
+<view class="detail-item-label">学生姓名：</view>
+<view class="detail-item-text">{{detailList.xueshengxingming}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingbie,随-->
+<view class="detail-item-box" >
+<view class="detail-item-label">性别：</view>
+<view class="detail-item-text">{{detailList.xingbie}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, banji,随-->
+<view class="detail-item-box" >
+<view class="detail-item-label">班级：</view>
+<view class="detail-item-text">{{detailList.banji}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, jiazhangzhanghao,下2-->
+<view class="detail-item-box" >
+<view class="detail-item-label">家长账号：</view>
+<view class="detail-item-text">{{detailList.jiazhangzhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, jiazhangxingming,随-->
+<view class="detail-item-box" >
+<view class="detail-item-label">家长姓名：</view>
+<view class="detail-item-text">{{detailList.jiazhangxingming}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">日期：</view>
+<view class="detail-item-text">{{detailList.riqi}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">考勤状态：</view>
+<view class="detail-item-text">{{detailList.kaoqinzhuangtai}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

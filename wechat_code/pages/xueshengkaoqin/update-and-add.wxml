@@ -1,0 +1,73 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+<view class="item-box">
+    <view class="item-label" >学号</view>
+    <picker   class="down-item-picker"     bindchange="xuehaoChange" value="{{xuehaoIndex}}"  range="{{xuehaoList}}">
+                <view class="down-item-picker-text">
+                    {{xuehaoIndex||xuehaoIndex==0?xuehaoList[xuehaoIndex]:"请选择学号"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">学生姓名</view>
+        <input  class="item-input" type="text"   placeholder="学生姓名" model:value="{{xueshengxingming}}" />
+    </view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">性别</view>
+        <input  class="item-input" type="text"   placeholder="性别" model:value="{{xingbie}}" />
+    </view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">班级</view>
+        <input  class="item-input" type="text"   placeholder="班级" model:value="{{banji}}" />
+    </view>
+<view class="item-box">
+    <view class="item-label" >家长账号</view>
+    <picker   class="down-item-picker"     bindchange="jiazhangzhanghaoChange" value="{{jiazhangzhanghaoIndex}}"  range="{{jiazhangzhanghaoList}}">
+                <view class="down-item-picker-text">
+                    {{jiazhangzhanghaoIndex||jiazhangzhanghaoIndex==0?jiazhangzhanghaoList[jiazhangzhanghaoIndex]:"请选择家长账号"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">家长姓名</view>
+        <input  class="item-input" type="text"   placeholder="家长姓名" model:value="{{jiazhangxingming}}" />
+    </view>
+    <view class="item-box">
+        <view class="item-label">日期</view>
+        <picker   class="down-item-picker"    mode="date" value="{{riqi}}"  bindchange="riqiChange" >
+            <view class="down-item-picker-text">  {{riqi}}</view>
+        </picker>
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >考勤状态</view>
+    <picker   class="down-item-picker"     bindchange="kaoqinzhuangtaiChange" value="{{kaoqinzhuangtaiIndex}}"  range="{{kaoqinzhuangtaiList}}">
+                <view class="down-item-picker-text">
+                    {{kaoqinzhuangtaiIndex||kaoqinzhuangtaiIndex==0?kaoqinzhuangtaiList[kaoqinzhuangtaiIndex]:"请选择考勤状态"}}
+                </view>
+    </picker>
+</view>
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

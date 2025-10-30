@@ -1,0 +1,76 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+    <!-- ${column.loginUser}, jiaoshixingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">教师姓名：</view>
+<view class="detail-item-text">{{detailList.jiaoshixingming}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, xingbie,下-->
+<view class="detail-item-box" >
+<view class="detail-item-label">性别：</view>
+<view class="detail-item-text">{{detailList.xingbie}}</view>
+</view>
+
+
+<view class="detail-detail-img-box">
+<view class="detail-item-label">图片：</view>
+<image class="detail-detail-img-img" wx:if="{{detailList.tupian}}"  src="{{baseURL+picture[0]}}"></image>
+</view>
+    <!-- ${column.loginUser}, lianxifangshi,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">联系方式：</view>
+<view class="detail-item-text">{{detailList.lianxifangshi}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, shenfenzhenghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">身份证号：</view>
+<view class="detail-item-text">{{detailList.shenfenzhenghao}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

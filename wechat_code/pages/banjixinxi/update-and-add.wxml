@@ -1,0 +1,56 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">班级</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.banji==true}}"  placeholder="班级" model:value="{{banji}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">人数</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.renshu==true}}"  placeholder="人数" model:value="{{renshu}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >班主任</view>
+    <picker   class="down-item-picker"     bindchange="jiaoshixingmingChange" value="{{jiaoshixingmingIndex}}"  range="{{jiaoshixingmingList}}">
+                <view class="down-item-picker-text">
+                    {{jiaoshixingmingIndex||jiaoshixingmingIndex==0?jiaoshixingmingList[jiaoshixingmingIndex]:"请选择班主任"}}
+                </view>
+    </picker>
+</view>
+<view class="item-box"  >
+    <view class="item-label">班级详情</view>
+
+    <textarea model:value="{{banjixiangqing}}" placeholder="班级详情"     data-info="{{banjixiangqing}}" maxlength="300" id="banjixiangqing"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

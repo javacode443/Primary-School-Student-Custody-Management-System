@@ -1,0 +1,74 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">反馈编号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.fankuibianhao==true}}"  placeholder="反馈编号" model:value="{{fankuibianhao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">家长账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jiazhangzhanghao==true}}"  placeholder="家长账号" model:value="{{jiazhangzhanghao}}" />
+    </view>
+
+    <view class="item-box">
+        <view class="item-label">家长姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.jiazhangxingming==true}}"  placeholder="家长姓名" model:value="{{jiazhangxingming}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >教师工号</view>
+    <picker   class="down-item-picker"     bindchange="jiaoshigonghaoChange" value="{{jiaoshigonghaoIndex}}"  range="{{jiaoshigonghaoList}}">
+                <view class="down-item-picker-text">
+                    {{jiaoshigonghaoIndex||jiaoshigonghaoIndex==0?jiaoshigonghaoList[jiaoshigonghaoIndex]:"请选择教师工号"}}
+                </view>
+    </picker>
+</view>
+    <view class="item-box">
+        <!-- 随 -->
+
+        <view class="item-label">教师姓名</view>
+        <input  class="item-input" type="text"   placeholder="教师姓名" model:value="{{jiaoshixingming}}" />
+    </view>
+<view class="item-box"  >
+    <view class="item-label">反馈详情</view>
+
+    <textarea model:value="{{fankuixiangqing}}" placeholder="反馈详情"     data-info="{{fankuixiangqing}}" maxlength="300" id="fankuixiangqing"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

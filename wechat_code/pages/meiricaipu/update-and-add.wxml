@@ -1,0 +1,43 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">日期</view>
+        <picker   class="down-item-picker"    mode="date" value="{{riqi}}"  bindchange="riqiChange" >
+            <view class="down-item-picker-text">  {{riqi}}</view>
+        </picker>
+    </view>
+
+<view class="item-box"    bindtap="uploadtupian">
+    <view   class="item-label">图片</view>
+    <image  src="{{tupianPath?tupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+    <view class="item-label" >用餐时间</view>
+    <picker   class="down-item-picker"     bindchange="yongcanshijianChange" value="{{yongcanshijianIndex}}"  range="{{yongcanshijianList}}">
+                <view class="down-item-picker-text">
+                    {{yongcanshijianIndex||yongcanshijianIndex==0?yongcanshijianList[yongcanshijianIndex]:"请选择用餐时间"}}
+                </view>
+    </picker>
+</view>
+<view class="item-box"  >
+    <view class="item-label">菜谱详情</view>
+
+    <textarea model:value="{{caipuxiangqing}}" placeholder="菜谱详情"     data-info="{{caipuxiangqing}}" maxlength="300" id="caipuxiangqing"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

@@ -1,0 +1,81 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">班级：</view>
+<view class="detail-item-text">{{detailList.banji}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">教师工号：</view>
+<view class="detail-item-text">{{detailList.jiaoshigonghao}}</view>
+</view>
+    <!-- ${column.loginUser}, jiaoshixingming,随-->
+<view class="detail-item-box" >
+<view class="detail-item-label">教师姓名：</view>
+<view class="detail-item-text">{{detailList.jiaoshixingming}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">评价等级：</view>
+<view class="detail-item-text">{{detailList.pingjiadengji}}</view>
+</view>
+    <!-- ${column.loginUser}, jiazhangzhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">家长账号：</view>
+<view class="detail-item-text">{{detailList.jiazhangzhanghao}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, jiazhangxingming,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">家长姓名：</view>
+<view class="detail-item-text">{{detailList.jiazhangxingming}}</view>
+</view>
+
+
+
+
+
+
+<view class="detail-item-box">
+<view class="detail-item-label">评价详情</view>
+<view class="detail-item-text">{{detailList.pingjiaxiangqing}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

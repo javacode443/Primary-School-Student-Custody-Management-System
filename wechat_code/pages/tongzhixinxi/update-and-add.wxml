@@ -1,0 +1,55 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">通知标题</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.tongzhibiaoti==true}}"  placeholder="通知标题" model:value="{{tongzhibiaoti}}" />
+    </view>
+
+<view class="item-box">
+    <view class="item-label" >通知类型</view>
+    <picker   class="down-item-picker"     bindchange="tongzhileixingChange" value="{{tongzhileixingIndex}}"  range="{{tongzhileixingList}}">
+                <view class="down-item-picker-text">
+                    {{tongzhileixingIndex||tongzhileixingIndex==0?tongzhileixingList[tongzhileixingIndex]:"请选择通知类型"}}
+                </view>
+    </picker>
+</view>
+<view class="item-box"    bindtap="uploadfengmian">
+    <view   class="item-label">封面</view>
+    <image  src="{{fengmianPath?fengmianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+    <view class="item-box"  >
+        <view class="item-label">发布时间</view>
+        <view class="down-item-picker"  bindtap="onfabushijianTap">
+            <view class="down-item-picker-text">         {{fabushijian}}</view>
+        </view>
+    </view>
+    <com-date isShowPicker="{{showfabushijian}}" bind:dateHandler="fabushijianTap"></com-date>
+<view class="item-box"  >
+    <view class="item-label">通知详情</view>
+
+    <textarea model:value="{{tongzhixiangqing}}" placeholder="通知详情"     data-info="{{tongzhixiangqing}}" maxlength="300" id="tongzhixiangqing"></textarea>
+</view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>
